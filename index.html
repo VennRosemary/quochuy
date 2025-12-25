@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Trần Quốc Huy 12A2</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f2f5;
+            color: #1c1e21;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2d3436 0%, #000000 100%);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            border-radius: 0 0 30px 30px;
+        }
+
+        .avatar-container {
+            margin-bottom: 20px;
+        }
+
+        .avatar {
+            width: 200px;
+            height: 300px;
+            border-radius: 50%;
+            border: 5px solid rgba(255, 255, 255, 0.2);
+            object-fit: cover;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+            transition: transform 0.5s ease;
+        }
+
+        .avatar:hover {
+            transform: scale(1.05) rotate(5deg);
+        }
+
+
+        .card {
+            background: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .border-green {
+            border-top: 6px solid #00b894;
+        }
+
+        .border-red {
+            border-top: 6px solid #d63031;
+        }
+
+        .border-blue {
+            border-top: 6px solid #0984e3;
+        }
+
+
+        .hobbies-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .hobby-item {
+            text-align: center;
+        }
+
+        .hobby-item img {
+            width: 100%;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 5px;
+            filter: grayscale(30%);
+            transition: 0.3s;
+        }
+
+        .hobby-item img:hover {
+            filter: grayscale(0%);
+            transform: translateY(-3px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #636e72;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <div class="avatar-container">
+                <img src="https://lh3.google.com/u/0/d/1WoNtfluBMAUVb_mWVij26IEgD-P-IAMc=w1920-h911-iv1?auditContext=prefetch"
+                    alt="Ảnh chân dung" class="avatar">
+            </div>
+            <h1>Trần Quốc Huy</h1>
+            <p>Lớp 12A2 - Trường THPT Nguyễn Trân</p>
+            <p>Ngày sinh: 28/09/2008</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card border-green">
+            <h2>💪 Sở Trường</h2>
+            <div class="content-with-img">
+                <ul>
+                    <li><strong>Học tập</strong> Có khả năng ghi nhớ tốt, làm bài cẩn thận</li>
+                    <li><strong>Tư duy:</strong> Giải quyết vấn đề logic tốt.</li>
+                    <li><strong>Kỹ năng:</strong> Giao tiếp khá tốt, biết lắng nghe và làm việc nhóm.</li>
+                </ul>
+            </div>
+        </section>
+        <section class="card border-red">
+            <h2>⚠️ Sở Đoản</h2>
+            <ul>
+                <li><strong>Tập trung</strong> Dễ bị xao nhãng khi có nhiều việc cùng lúc</li>
+                <li><strong>Thời gian:</strong> Quản lý thời gian chưa thật sự tốt</li>
+            </ul>
+        </section>
+        <section class="card border-blue">
+            <h2>🎨 Sở Thích</h2>
+            <div class="hobbies-grid">
+                <div class="hobby-item">
+                    <span>🏀 Bóng rổ</span>
+                </div>
+                <div class="hobby-item">
+                    <span>🎧 Âm nhạc</span>
+                </div>
+                <div class="hobby-item">
+                    <span>⚽ Bóng đá</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 - Trần Quốc Huy 12A2</p>
+    </footer>
+
+</body>
